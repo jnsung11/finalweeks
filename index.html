@@ -903,7 +903,9 @@ V.addEventListener("pointerleave", () => {
 });
 V.addEventListener("pointerdown", t => {
   let e = Ut(t.clientX, t.clientY);
-  a.moved = 0, tt = [t.clientX, t.clientY, e], e && (yt(e), t.button === 0 && (w = e.kind === "all" && a.focusMap ? {
+  a.moved = 0, tt = [t.clientX, t.clientY, e], e && (yt(e), t.button === 0 && (w = v === "common" && E === "group" ? (e.kind === "map" && e.M === H ? e : {
+    kind: "all"
+  }) : e.kind === "all" && a.focusMap ? {
     kind: "map",
     M: a.focusMap
   } : e, nt = [t.clientX, t.clientY], e.P && (e.P.fly = null, e.P.vel = [0, 0]), e.M && (e.M.vel = [0, 0]), e.kind === "all" && (a.vel = [0, 0]), V.setPointerCapture(t.pointerId)))
